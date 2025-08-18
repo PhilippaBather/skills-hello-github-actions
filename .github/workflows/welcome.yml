@@ -5,7 +5,7 @@ on:
     types: [opened]
 
 permissions:
-  pull_request: write
+  pull-request: write
 
 jobs:
   name: Post welcome comment
