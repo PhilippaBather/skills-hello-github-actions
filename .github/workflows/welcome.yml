@@ -7,9 +7,8 @@ permissions:
   pull-requests: write
 
 jobs:
-  name: Post welcome comment
+  name: welcome
   runs-on: ubuntu-latest
-
   steps:
     - run: gh pr comment "$PR_URL" --body "Welcome to the repository!"
       GITHUB_TOKEN: ${{ GITHUB_TOKEN }}
