@@ -6,3 +6,7 @@ on:
 
 permissions:
   pull_request: write
+
+jobs:
+  name: Post welcome comment
+  runs-on: ubuntu-latest
